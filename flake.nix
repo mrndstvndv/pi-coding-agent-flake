@@ -17,7 +17,7 @@
       forAllSystems = lib.genAttrs systems;
       packageManifest = builtins.fromJSON (builtins.readFile ./package/package.json);
       version = packageManifest.dependencies."@earendil-works/pi-coding-agent";
-      npmDepsHash = "sha256-vNZnB0UnhWpeJpeYzMePFAKeYDXaglWZle+UXCiDKms=";
+      npmDepsHash = "sha256-1LImicwWDhLIR4XnJq/h4t3nMvLN65L9hQJEUNhyYlE=";
 
       mkPi = system:
         let
